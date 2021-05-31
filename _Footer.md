@@ -1,1 +1,0 @@
-import requests 필요 : Game.py
